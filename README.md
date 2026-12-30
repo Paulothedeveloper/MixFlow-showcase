@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://paulothedeveloper.github.io/mixflow-app/"><img src="assets/banner-motion.gif" alt="MixFlow: A música muda e a voz fica na frente" width="880" /></a>
+
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/mixflow-app/)**
+
+</div>
+
+<div align="center">
+
 <img src="assets/icone.png" alt="MixFlow" width="96" />
 
 # MixFlow
