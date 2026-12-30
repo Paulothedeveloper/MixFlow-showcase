@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/mixflow-app/"><img src="assets/banner-motion.gif" alt="MixFlow: A música muda e a voz fica na frente" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/MixFlow-showcase/"><img src="assets/banner-motion.gif" alt="MixFlow: A música muda e a voz fica na frente" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/mixflow-app/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/MixFlow-showcase/)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **A música muda no corte e a voz fica na frente, sem sair do DaVinci Resolve Studio. Em português, compra única.**
 
-[Conhecer](https://paulocodex.com/mixflow) · [Comprar](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=mixflow) · [Baixar](https://github.com/Paulothedeveloper/mixflow-app/releases/latest)
+[Conhecer](https://paulocodex.com/mixflow) · [Comprar](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=mixflow) · [Baixar](https://github.com/Paulothedeveloper/MixFlow-showcase/releases/latest)
 
 <img src="assets/tela-1200.webp" alt="Tela do MixFlow com a transição de música e as peças que a formam" width="880" />
 
