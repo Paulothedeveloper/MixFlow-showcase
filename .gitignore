@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.env
+.env.*
+*.key
+*.pem
+dist/
+build/
+node_modules/
+__pycache__/
